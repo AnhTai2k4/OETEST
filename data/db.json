@@ -1,0 +1,140 @@
+{
+  "stores": [
+    {
+      "id": 1,
+      "name": "Ding Tea",
+      "products": [
+        {
+          "id": 1,
+          "name": "Royal Milk Tea",
+          "price": 4.8,
+          "toppings": [
+            "Milk Foam",
+            "White Pearl"
+          ]
+        },
+        {
+          "id": 2,
+          "name": "Green Milk Tea",
+          "price": 4.6,
+          "toppings": [
+            "Pearl"
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Oolong Milk Tea",
+          "price": 5.1,
+          "toppings": [
+            "Pearl",
+            "Milk Foam"
+          ]
+        },
+        {
+          "id": 4,
+          "name": "Blueberry Milk Tea",
+          "price": 5.1,
+          "toppings": [
+            "Pearl",
+            "Milk Foam"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Tocotoco",
+      "products": [
+        {
+          "id": 2,
+          "name": "Green Milk Tea",
+          "price": 4.6,
+          "toppings": [
+            "Pearl"
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Mango Milk Tea",
+          "price": 5.1,
+          "toppings": [
+            "Aloe",
+            "Pearl"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Gongcha",
+      "products": [
+        {
+          "id": 3,
+          "name": "Oolong Milk Tea",
+          "price": 5.1,
+          "toppings": [
+            "Pearl",
+            "Milk Foam"
+          ]
+        },
+        {
+          "id": 1,
+          "name": "Royal Milk Tea",
+          "price": 4.8,
+          "toppings": [
+            "Milk Foam",
+            "White Pearl"
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Mango Milk Tea",
+          "price": 5.1,
+          "toppings": [
+            "Aloe",
+            "Pearl"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "LeeTee",
+      "products": [
+        {
+          "id": 3,
+          "name": "Oolong Milk Tea",
+          "price": 5.1,
+          "toppings": [
+            "Pearl",
+            "Milk Foam"
+          ]
+        },
+        {
+          "id": 1,
+          "name": "Royal Milk Tea",
+          "price": 4.8,
+          "toppings": [
+            "Milk Foam",
+            "White Pearl"
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Mango Milk Tea",
+          "price": 5.1,
+          "toppings": [
+            "Aloe",
+            "Pearl"
+          ]
+        }
+      ]
+    }
+  ],
+  "allToppings": [
+    "Aloe",
+    "Milk Foam",
+    "Pearl",
+    "White Pearl"
+  ]
+}
